@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "kickstarter-landing-page",
+			"path": "."
+		},
+		{
+			"name": "src",
+			"path": "../../Paziuk-Viktoriia/projects/Kickstarter/src"
+		}
+	],
+  "settings": {}
+}
